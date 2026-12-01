@@ -13,7 +13,7 @@
     </a>
     <a href="https://packagist.org/packages/chenjia404/dcat-admin" ><img src="https://poser.pugx.org/chenjia404/dcat-admin/v/stable" /></a> 
     <a href="https://packagist.org/packages/chenjia404/dcat-admin"><img src="https://img.shields.io/packagist/dt/chenjia404/dcat-admin.svg?color=" /></a> 
-    <a><img src="https://img.shields.io/badge/php-8.2+-59a9f8.svg?style=flat" /></a> 
+    <a><img src="https://img.shields.io/badge/php-8.3+-59a9f8.svg?style=flat" /></a> 
     <a><img src="https://img.shields.io/badge/laravel-12.x%20|%2013.x-59a9f8.svg?style=flat" ></a>
 </p>
 
@@ -61,7 +61,7 @@
 
 
 ### 环境
- - PHP >= 8.2（Laravel 13 需 PHP >= 8.3）
+ - PHP >= 8.3（须为仍在官方安全支持期内的版本，推荐 8.4 / 8.5）
  - Laravel 12.x ~ 13.x（仅支持仍在官方维护期内的版本）
  - Fileinfo PHP Extension
 
@@ -70,7 +70,7 @@
 首先需要安装`laravel`框架，如已安装可以跳过此步骤。如果您是第一次使用`laravel`，请务必先阅读文档 [安装 《Laravel中文文档》](https://learnku.com/docs/laravel/12.x/installation) ！
 ```bash
 composer create-project --prefer-dist laravel/laravel 项目名称 12.*
-# 或 Laravel 13（需 PHP >= 8.3）
+# 或 Laravel 13
 composer create-project --prefer-dist laravel/laravel 项目名称 13.*
 ```
 
